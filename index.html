@@ -426,6 +426,7 @@
       .featured p {
         color: #c5cdd2;
         font-size: 0.9rem;
+        white-space: pre-line;
       }
 
       .meta {
@@ -581,6 +582,7 @@
         line-height: 1.45;
         margin: 0 0 12px;
         color: #525b61;
+        white-space: pre-line;
       }
 
       .post-bottom {
@@ -2013,6 +2015,26 @@
             'Giờ thì em đã có anh ấy bên cạnh rồi, nhưng anh vẫn chờ em\n'+
             'Anh còn ở đấy không, trong tim ..',
         },
+                {
+          title: 'Cảm xúc mới',
+          cat: 'Tâm trạng',
+          date: '10.12.2026',
+          time: '22:10',
+          read: '1 phút đọc',
+          art: 'window',
+          tags: ['trống rỗng', 'im lặng', 'coffee mỗi tối'],
+          excerpt:
+            'Đã từng - Cố chấp - Yêu\n' +
+            'Một cảm giác khó tả nhưng rất tuyệt.',
+          body:
+            'lạ nhỉ\n' +
+            'đáng lẽ ra mình sẽ giận, sẽ phát điên lên và buồn đến nước mắt rơi chứ\n' +
+            'nhưng lại không,\n' +
+            'mấy hôm nay mình chỉ im lặng, vẫn coffee mỗi tối,\n' +
+            'thấy trống rỗng\n' +
+            'lướt tiktok trầm ngâm một hồi lâu rồi về\n' +
+            'do hết nước mắt hay cảm xúc dần chai sạn vậy.',
+        },
       ];
       const IMG = {
         'Cuộc sống của anh': 'images/21_snoopy_thought_bubbles_rain.png',
@@ -2042,6 +2064,7 @@
         'Đợi cô đáp lại, hay đợi lòng chết đi': 'images/23_snoopy_slumped_cigarette_girl_rain.png',
         'Anh vẫn sống, nhưng không thể quên được chúng ta': 'images/24_snoopy_girl_riding_bike_rain.png',
         'Lại lần nữa gửi em...': 'images/25_snoopy_bed_thinking_girl_rain.png',
+        'Cảm xúc mới': 'images/26_snoopy_screen_four_emotions.png',
       };
       posts.forEach((p) => {
         if (IMG[p.title]) p.img = IMG[p.title];
